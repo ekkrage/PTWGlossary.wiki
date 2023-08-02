@@ -1,3 +1,8 @@
+Professional technical writing(PTW) and technical communications(TC) involve highly specialized vocabulary. This resource aims to make acronyms related to PTW and TC more accessible to program students and others.
+
+The _Merriam-Webster Dictionary_ defines an [acronym](https://www.merriam-webster.com/dictionary/acronym) as "a word (such as NATO, radar, or laser) formed from the initial letter or letters of each of the successive parts or major parts of a compound term or an [abbreviation](https://www.merriam-webster.com/dictionary/abbreviation) (such as FBI) formed from initial letters, known as an [initialism](https://www.merriam-webster.com/dictionary/initialism)."
+
+
 | Acronym       | Definition                                                              | Session | Definition-Source-Title                                                         |
 |---------------|-------------------------------------------------------------------------|---------|---------------------------------------------------------------------------------|
 | A11Y          | Accessibility                                                           | Week 3  | [What Does a11y Mean?, California State University Northridge](https://www.csun.edu/it/news/what-does-a11y-mean#)                    |
