@@ -85,10 +85,10 @@ More on acronyms:
 | XHTML         | Extensible HyperText Markup Language                                    | Week 3  | [HTML Versus XHTML, W3Schools](https://www.w3schools.com/html/html_xhtml.asp)                                                    |
 | XML           | Extensible markup language                                              | Week 1  | [XML Introduction, W3Schools](https://www.w3schools.com/xml/xml_whatis.asp)                                                     |
 
-**Note**: This list is a compilation of acronyms to support student learning related to the 2023 summer cohort of the PTW certificate at the University of Washington (UW) Professional & Continuing Education (UWCPE, UWC²). This list is not inclusive of every word or phrase within the program. General definitions are provided for reference only.
+**Note**: This list is a compilation of acronyms to support student learning related to the 2023 wpring cohort of the [PTW certificate at the University of Washington (UW) Professional & Continuing Education (UWCPE, UWC²)](https://www.pce.uw.edu/certificates/professional-technical-writing). This list is not inclusive of every word or phrase within the program. General definitions are provided for reference only.
 
 ## Contributors
-Ami Remmers - Editor (Secondary)
-Erin Krage - Production Specialist
-Kevan G O'Connell - Editor & Project Manager (Primary)
-Vickey Izzard - Writer
+Ami Remmers - Editor (Secondary)  
+Erin Krage - Production Specialist  
+Kevan G O'Connell - Editor & Project Manager (Primary)  
+Vickey Izzard - Writer  
