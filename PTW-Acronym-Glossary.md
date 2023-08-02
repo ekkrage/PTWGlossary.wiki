@@ -1,8 +1,16 @@
-Professional technical writing(PTW) and technical communications(TC) involve highly specialized vocabulary. This resource aims to make acronyms related to PTW and TC more accessible to program students and others.
 
+Professional technical writing(PTW) and technical communications(TC) involve highly specialized vocabulary. This resource aims to make acronyms related to PTW and TC more accessible to University of Washington PTW program students* and others.
+
+## About Acronyms
 The _Merriam-Webster Dictionary_ defines an [acronym](https://www.merriam-webster.com/dictionary/acronym) as "a word (such as NATO, radar, or laser) formed from the initial letter or letters of each of the successive parts or major parts of a compound term or an [abbreviation](https://www.merriam-webster.com/dictionary/abbreviation) (such as FBI) formed from initial letters, known as an [initialism](https://www.merriam-webster.com/dictionary/initialism)."
 
+More on acronyms:
+* An abbreviation is a truncated word (such as TTY).
+* An acronym comprises parts of the phrase it stands for and is pronounced as a word (such as ARM, DITA, ISO, SAAS, etc.).
+* An initialism is an acronym pronounced as individual letters (such as PTW and STC).
+* A numeronym[4] is a number-based word with a number to form an abbreviation or a word with the letters between the first and the last letter replaced by a number that represents the number of letters omitted (such as L10N for localization).
 
+## Acronym List
 | Acronym       | Definition                                                              | Session | Definition-Source-Title                                                         |
 |---------------|-------------------------------------------------------------------------|---------|---------------------------------------------------------------------------------|
 | A11Y          | Accessibility                                                           | Week 3  | [What Does a11y Mean?, California State University Northridge](https://www.csun.edu/it/news/what-does-a11y-mean#)                    |
@@ -76,3 +84,11 @@ The _Merriam-Webster Dictionary_ defines an [acronym](https://www.merriam-webste
 | WIFM          | What's in it for me?                                                    | Week 1  |                                                                                 |
 | XHTML         | Extensible HyperText Markup Language                                    | Week 3  | [HTML Versus XHTML, W3Schools](https://www.w3schools.com/html/html_xhtml.asp)                                                    |
 | XML           | Extensible markup language                                              | Week 1  | [XML Introduction, W3Schools](https://www.w3schools.com/xml/xml_whatis.asp)                                                     |
+
+**Note**: This list is a compilation of acronyms to support student learning related to the 2023 summer cohort of the PTW certificate at the University of Washington (UW) Professional & Continuing Education (UWCPE, UWC²). This list is not inclusive of every word or phrase within the program. General definitions are provided for reference only.
+
+## Contributors
+Ami Remmers - Editor (Secondary)
+Erin Krage - Production Specialist
+Kevan G O'Connell - Editor & Project Manager (Primary)
+Vickey Izzard - Writer
