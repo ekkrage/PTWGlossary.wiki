@@ -8,7 +8,7 @@ More on acronyms:
 * An abbreviation is a truncated word (such as TTY).
 * An acronym comprises parts of the phrase it stands for and is pronounced as a word (such as ARM, DITA, ISO, SAAS, etc.).
 * An initialism is an acronym pronounced as individual letters (such as PTW and STC).
-* A [numeronym](https://en.wikipedia.org/wiki/Numeronym#:~:text=A%20numeronym%20is%20a%20number,an%20acronym%20or%20an%20initialism).) is a number-based word with a number to form an abbreviation or a word with the letters between the first and the last letter replaced by a number that represents the number of letters omitted (such as L10N for localization).
+* A [numeronym](https://en.wikipedia.org/wiki/Numeronym#:~:text=A%20numeronym%20is%20a%20number,an%20acronym%20or%20an%20initialism) is a number-based word with a number to form an abbreviation or a word with the letters between the first and the last letter replaced by a number that represents the number of letters omitted (such as L10N for localization).
 
 ## Acronym List
 | Acronym       | Definition                                                              | Session | Source                                                         |
@@ -24,15 +24,15 @@ More on acronyms:
 | CX            | Customer experience                                                     | Week 2  | Content Strategy: Crafting the User Experience, Cate McGehee course Winter 2020 |
 | DE            | Two-character code designating the German language for ISO 639-1        | Week 3  |                                                                                 |
 | Dev           | Software developer or development                                       | Week 6  |                                                                                 |
-| DITA          | Darwin information typing architecture                                  | Week 1  | [OASIS Darwin Information Typing Architecture (DITA) TC, OASIS Open](https://www.oasis-open.org/committees/dita/faq.php)              |
+| DITA          | Darwin Information Typing Architecture                                  | Week 1  | [OASIS Darwin Information Typing Architecture (DITA) TC, OASIS Open](https://www.oasis-open.org/committees/dita/faq.php)              |
 | DM            | Disability management                                                   | Week 3  | [Wikipedia, Accessibility](https://en.wikipedia.org/wiki/Accessibility)                                                      |
 | EN            | Two-character code designating the English language for ISO 639-1       | Week 3  |                                                                                 |
 | en_GB         | Five-character code designating the English language code for IZO-639-1 | Week 3  |                                                                                 |
 | EOD           | End of day                                                              | Week 4  |                                                                                 |
 | ES            | Two-character code designating the Spanish language for ISO 639-1       | Week 3  |                                                                                 |
-| H1, H2, H3... | Heading 1, heading 2...                                                 | Week 3  | [What Are H1, H2, H3 meta tags?, Proximacy](https://proximacy.sg/what-are-h1-h2-h3-meta-tags/)                                       |
+| H1, H2, H3... | Heading 1, Heading 2...                                                 | Week 3  | [What Are H1, H2, H3 meta tags?, Proximacy](https://proximacy.sg/what-are-h1-h2-h3-meta-tags/)                                       |
 | HH            | Format for hours as two-digits                                          | Week 3  | [Security Questions, WHMCS](https://docs.whmcs.com/Security_Questions)                                                       |
-| HTML          | Hypertext markup language                                               | Week 1  | [HTML Introduction, W3Schools](https://www.w3schools.com/html/html_intro.asp)                                                    |
+| HTML          | Hypertext Markup Language                                               | Week 1  | [HTML Introduction, W3Schools](https://www.w3schools.com/html/html_intro.asp)                                                    |
 | HW            | Homework                                                                | Week 1  |                                                                                 |
 | I17N          | Internationalization                                                    | Week 3  |                                                                                 |
 | IA            | Instructional Assistant                                                 | Week 1  |                                                                                 |
@@ -43,7 +43,7 @@ More on acronyms:
 | IXD           | Interaction design                                                      | Week 3  |                                                                                 |
 | JA            | Two-character code designating the Japanese language for ISO 639-1      | Week 3  |                                                                                 |
 | JSTOR         | Journal storage                                                         | Week 3  | [Accessibility, Wikipedia](https://en.wikipedia.org/wiki/Accessibility)                                                        |
-| JTBD          | Jobs-to-be-done                                                         | Week 1  | [What Is Jobs-to-be-Done?, Ulwick](https://jobs-to-be-done.com/what-is-jobs-to-be-done-fea59c8e39eb)                                                |
+| JTBD          | Jobs-to-be-Done                                                         | Week 1  | [What Is Jobs-to-be-Done?, Ulwick](https://jobs-to-be-done.com/what-is-jobs-to-be-done-fea59c8e39eb)                                                |
 | L10N          | Localization                                                            | Week 3  |                                                                                 |
 | LTR           | Left-to-right                                                           | Week 3  | [UX/UI Design for globalization – more than just translation, IXD@Pratt](https://ixd.prattsi.org/2018/12/ux-ui-design-for-globalization-more-than-just-translation/)          |
 | MB            | Megabyte                                                                | Week 3  |                                                                                 |
@@ -56,7 +56,7 @@ More on acronyms:
 | POUR          | Perceivable, operable, understandable, and robust                       | Week 3  |                                                                                 |
 | PP            | Portfolio project                                                       | Week 1  |                                                                                 |
 | PTW           | Professional technical writing                                          | Week 1  | [Certificate in Professional Technical Writing, University of Washington](https://www.pce.uw.edu/certificates/professional-technical-writing)         |
-| PW            | Plain Writing or Practical writing                                      | Week 1  |                                                                                 |
+| PW            | Plain writing or practical writing                                      | Week 1  |                                                                                 |
 | QA            | Quality assurance                                                       | Week 6  |                                                                                 |
 | RFP           | Request for proposal                                                    | Week 1  |                                                                                 |
 | ROI           | Return on investment                                                    | Week 1  | [What Really Matters: Focusing on Top Tasks, Gerry McGovern](https://articles.centercentre.com/focusing_top_tasks/)                      |
@@ -83,7 +83,7 @@ More on acronyms:
 | WCAG          | Web Content Accessibility Guidelines                                    | Week 3  | [WCAG 2 Overview, W3C Web Accessibility Initiative WAI](https://www.w3.org/WAI/standards-guidelines/wcag/)                           |
 | WIFM          | What's in it for me?                                                    | Week 1  |                                                                                 |
 | XHTML         | Extensible HyperText Markup Language                                    | Week 3  | [HTML Versus XHTML, W3Schools](https://www.w3schools.com/html/html_xhtml.asp)                                                    |
-| XML           | Extensible markup language                                              | Week 1  | [XML Introduction, W3Schools](https://www.w3schools.com/xml/xml_whatis.asp)                                                     |
+| XML           | Extensible Markup Language                                              | Week 1  | [XML Introduction, W3Schools](https://www.w3schools.com/xml/xml_whatis.asp)                                                     |
 
 *This list is a compilation of acronyms to support student learning related to the 2023 Spring cohort of the [PTW certificate at the University of Washington (UW) Professional & Continuing Education (UWCPE, UWC²)](https://www.pce.uw.edu/certificates/professional-technical-writing). This list is not inclusive of every word or phrase within the program. General definitions are for reference only.
 
