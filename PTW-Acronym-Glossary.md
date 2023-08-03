@@ -1,14 +1,14 @@
 
-Professional technical writing(PTW) and technical communications(TC) involve highly specialized vocabulary. This resource aims to make acronyms related to PTW and TC more accessible to University of Washington PTW program students* and others.
+Professional technical writing (PTW) and technical communications (TC) involve highly specialized vocabulary. This resource aims to make acronyms related to PTW and TC more accessible to University of Washington PTW program students* and others.
 
 ## About Acronyms
-The _Merriam-Webster Dictionary_ defines an [acronym](https://www.merriam-webster.com/dictionary/acronym) as "a word (such as NATO, radar, or laser) formed from the initial letter or letters of each of the successive parts or major parts of a compound term or an [abbreviation](https://www.merriam-webster.com/dictionary/abbreviation) (such as FBI) formed from initial letters, known as an [initialism](https://www.merriam-webster.com/dictionary/initialism)."
+The [Merriam-Webster Dictionary](https://www.merriam-webster.com/) defines an [acronym](https://www.merriam-webster.com/dictionary/acronym) as "a word (such as NATO, radar, or laser) formed from the initial letter or letters of each of the successive parts or major parts of a compound term or an [abbreviation](https://www.merriam-webster.com/dictionary/abbreviation) (such as FBI) formed from initial letters, known as an [initialism](https://www.merriam-webster.com/dictionary/initialism)."
 
 More on acronyms:
 * An abbreviation is a truncated word (such as TTY).
 * An acronym comprises parts of the phrase it stands for and is pronounced as a word (such as ARM, DITA, ISO, SAAS, etc.).
 * An initialism is an acronym pronounced as individual letters (such as PTW and STC).
-* A numeronym[4] is a number-based word with a number to form an abbreviation or a word with the letters between the first and the last letter replaced by a number that represents the number of letters omitted (such as L10N for localization).
+* A [numeronym](https://en.wikipedia.org/wiki/Numeronym#:~:text=A%20numeronym%20is%20a%20number,an%20acronym%20or%20an%20initialism).) is a number-based word with a number to form an abbreviation or a word with the letters between the first and the last letter replaced by a number that represents the number of letters omitted (such as L10N for localization).
 
 ## Acronym List
 | Acronym       | Definition                                                              | Session | Definition-Source-Title                                                         |
@@ -22,14 +22,14 @@ More on acronyms:
 | CSS           | Cascading style sheets                                                  | Week 1  | [CSS Introduction, W3Schools](https://www.w3schools.com/css/css_intro.asp)                                                     |
 | CSV           | Comma-separated values                                                  | Week 1  |                                                                                 |
 | CX            | Customer experience                                                     | Week 2  | Content Strategy: Crafting the User Experience, Cate McGehee course Winter 2020 |
-| DE            | Two character code designating the German language for ISO 639-1        | Week 3  |                                                                                 |
+| DE            | Two-character code designating the German language for ISO 639-1        | Week 3  |                                                                                 |
 | Dev           | Software developer or development                                       | Week 6  |                                                                                 |
 | DITA          | Darwin information typing architecture                                  | Week 1  | [OASIS Darwin Information Typing Architecture (DITA) TC, OASIS Open](https://www.oasis-open.org/committees/dita/faq.php)              |
 | DM            | Disability management                                                   | Week 3  | [Wikipedia, Accessibility](https://en.wikipedia.org/wiki/Accessibility)                                                      |
-| EN            | Two character code designating the English language for ISO 639-1       | Week 3  |                                                                                 |
-| en_GB         | Five character code designating the English language code for IZO-639-1 | Week 3  |                                                                                 |
+| EN            | Two-character code designating the English language for ISO 639-1       | Week 3  |                                                                                 |
+| en_GB         | Five-character code designating the English language code for IZO-639-1 | Week 3  |                                                                                 |
 | EOD           | End of day                                                              | Week 4  |                                                                                 |
-| ES            | Two character code designating the Spanish language for ISO 639-1       | Week 3  |                                                                                 |
+| ES            | Two-character code designating the Spanish language for ISO 639-1       | Week 3  |                                                                                 |
 | H1, H2, H3... | Heading 1, heading 2...                                                 | Week 3  | [What Are H1, H2, H3 meta tags?, Proximacy](https://proximacy.sg/what-are-h1-h2-h3-meta-tags/)                                       |
 | HH            | Format for hours as two-digits                                          | Week 3  | [Security Questions, WHMCS](https://docs.whmcs.com/Security_Questions)                                                       |
 | HTML          | Hypertext markup language                                               | Week 1  | [HTML Introduction, W3Schools](https://www.w3schools.com/html/html_intro.asp)                                                    |
@@ -41,7 +41,7 @@ More on acronyms:
 | ISO           | International Organization for Standardization                          | Week 3  |                                                                                 |
 | IT            | Information technology                                                  | Week 3  | [Accessibility, Wikipedia](https://en.wikipedia.org/wiki/Accessibility)                                                        |
 | IXD           | Interaction design                                                      | Week 3  |                                                                                 |
-| JA            | Two character code designating the Japanese language for ISO 639-1      | Week 3  |                                                                                 |
+| JA            | Two-character code designating the Japanese language for ISO 639-1      | Week 3  |                                                                                 |
 | JSTOR         | Journal storage                                                         | Week 3  | [Accessibility, Wikipedia](https://en.wikipedia.org/wiki/Accessibility)                                                        |
 | JTBD          | Jobs-to-be-done                                                         | Week 1  | [What Is Jobs-to-be-Done?, Ulwick](https://jobs-to-be-done.com/what-is-jobs-to-be-done-fea59c8e39eb)                                                |
 | L10N          | Localization                                                            | Week 3  |                                                                                 |
@@ -85,7 +85,10 @@ More on acronyms:
 | XHTML         | Extensible HyperText Markup Language                                    | Week 3  | [HTML Versus XHTML, W3Schools](https://www.w3schools.com/html/html_xhtml.asp)                                                    |
 | XML           | Extensible markup language                                              | Week 1  | [XML Introduction, W3Schools](https://www.w3schools.com/xml/xml_whatis.asp)                                                     |
 
-**Note**: This list is a compilation of acronyms to support student learning related to the 2023 wpring cohort of the [PTW certificate at the University of Washington (UW) Professional & Continuing Education (UWCPE, UWC²)](https://www.pce.uw.edu/certificates/professional-technical-writing). This list is not inclusive of every word or phrase within the program. General definitions are provided for reference only.
+*This list is a compilation of acronyms to support student learning related to the 2023 Spring cohort of the [PTW certificate at the University of Washington (UW) Professional & Continuing Education (UWCPE, UWC²)](https://www.pce.uw.edu/certificates/professional-technical-writing). This list is not inclusive of every word or phrase within the program. General definitions are for reference only.
 
 ## Contributors
-  
+Ami R.  
+Erin K.  
+Kevan O.
+Vickey I.
