@@ -90,5 +90,5 @@ More on acronyms:
 ## Contributors
 Ami R.  
 Erin K.  
-Kevan O.
+Kevan O.  
 Vickey I.
