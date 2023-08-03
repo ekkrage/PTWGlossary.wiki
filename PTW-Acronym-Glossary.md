@@ -11,7 +11,7 @@ More on acronyms:
 * A [numeronym](https://en.wikipedia.org/wiki/Numeronym#:~:text=A%20numeronym%20is%20a%20number,an%20acronym%20or%20an%20initialism).) is a number-based word with a number to form an abbreviation or a word with the letters between the first and the last letter replaced by a number that represents the number of letters omitted (such as L10N for localization).
 
 ## Acronym List
-| Acronym       | Definition                                                              | Session | Definition-Source-Title                                                         |
+| Acronym       | Definition                                                              | Session | Source                                                         |
 |---------------|-------------------------------------------------------------------------|---------|---------------------------------------------------------------------------------|
 | A11Y          | Accessibility                                                           | Week 3  | [What Does a11y Mean?, California State University Northridge](https://www.csun.edu/it/news/what-does-a11y-mean#)                    |
 | ADA           | Americans with Disabilities Act                                         | Week 3  | [History of Accessible Technology, Stanford](https://cs.stanford.edu/people/eroberts/courses/soco/projects/2005-06/accessibility/firstwave.html)                                      |
